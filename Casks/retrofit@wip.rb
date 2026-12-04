@@ -1,25 +1,25 @@
 # Written by retrofit's release workflow (cmd/release cask) for each
 # published build; an edit here is overwritten by the next one.
 cask "retrofit@wip" do
-  version "0.16.0-wip.107"
+  version "0.16.0-wip.108"
 
   on_macos do
     on_arm do
-      sha256 "2ba317cd84e6c80167831d593638b735db7ee129bdb68b93f65688324812ea72"
+      sha256 "39dd4a2cae0179a32c2fd855b1e1af43b43dde13eb60ee3011f701052631d02d"
       url "https://github.com/MonotonicHQ/retrofit/releases/download/bin-v#{version}/retrofit_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "ba32482804920fb31b164cac1662c7db5300f9eaa1cd0c5bcbd9d225103fdcf6"
+      sha256 "87061d84f0626b928b36312894b1cadd9ac0f6e39f35104850e31f1fd249e5ae"
       url "https://github.com/MonotonicHQ/retrofit/releases/download/bin-v#{version}/retrofit_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "f058d5bd0f52a804403bb87ec1aa06992499c32c6c127d6a183713241d9ad02e"
+      sha256 "1265dd34f7ce2451e91336f0d8d8b8bee20189799dd0af0ac0f2a2201dc244c0"
       url "https://github.com/MonotonicHQ/retrofit/releases/download/bin-v#{version}/retrofit_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "2fac8dbe3a868fea7ebe765f735eb88e845ca0640a8fc218bc68fad04f0cf1ca"
+      sha256 "06f81b06bf4aaf3557075aceade3c2da642e82fe0991a349bff2f84b9ab6b025"
       url "https://github.com/MonotonicHQ/retrofit/releases/download/bin-v#{version}/retrofit_linux_amd64.tar.gz"
     end
   end
@@ -31,12 +31,16 @@ cask "retrofit@wip" do
   conflicts_with cask: "retrofit"
 
   binary "retrofit"
+  manpage "man/man1/retrofit-catalog-accord.1"
+  manpage "man/man1/retrofit-catalog-compact.1"
   manpage "man/man1/retrofit-catalog-create.1"
   manpage "man/man1/retrofit-catalog-engine.1"
   manpage "man/man1/retrofit-catalog-member-add.1"
   manpage "man/man1/retrofit-catalog-member-remove.1"
   manpage "man/man1/retrofit-catalog-member.1"
   manpage "man/man1/retrofit-catalog-rename.1"
+  manpage "man/man1/retrofit-catalog-squash.1"
+  manpage "man/man1/retrofit-catalog-withdraw.1"
   manpage "man/man1/retrofit-catalog.1"
   manpage "man/man1/retrofit-data-capture.1"
   manpage "man/man1/retrofit-data-check.1"
