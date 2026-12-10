@@ -1,25 +1,25 @@
 # Written by retrofit's release workflow (cmd/release cask) for each
 # published build; an edit here is overwritten by the next one.
 cask "retrofit@wip" do
-  version "0.16.0-wip.121"
+  version "0.16.0-wip.122"
 
   on_macos do
     on_arm do
-      sha256 "e33164ee4850adb64ebe96538f1eb9eec71a844635eb0d3b4dc6c4f91eae312d"
+      sha256 "77582173b2b8172f38b3c7102330a5f508c695a1f67d34162ddf49606f89ab4a"
       url "https://github.com/MonotonicHQ/retrofit/releases/download/bin-v#{version}/retrofit_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "6d8bcfef4d464d85d0e9454a9222551e1a762d9b1c8f403c7e65493cf4cd24dd"
+      sha256 "48277d3e35cc282230513bdcaf9f00f5cba5487959a629a471a07a78fa7a6fd4"
       url "https://github.com/MonotonicHQ/retrofit/releases/download/bin-v#{version}/retrofit_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "46113455beb4d45c1d687a95f20e160b635a989c5095b0bf6fe8dc3fd987c9d8"
+      sha256 "7891ea99e81a1a4bb8af3caf182fdac11e76eb6d04681a0113b11c074a35122c"
       url "https://github.com/MonotonicHQ/retrofit/releases/download/bin-v#{version}/retrofit_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "5b3fdc40f6164ae1f705e8241f9f880ccfe0dc2376c16e188425083a230e2773"
+      sha256 "db1dac2248cb865e995dd94bb4ab49534c8644cccf7ca599a1d9cdc839f1a07e"
       url "https://github.com/MonotonicHQ/retrofit/releases/download/bin-v#{version}/retrofit_linux_amd64.tar.gz"
     end
   end
