@@ -1,25 +1,25 @@
 # Written by retrofit's release workflow (cmd/release cask) for each
 # published build; an edit here is overwritten by the next one.
 cask "retrofit" do
-  version "0.15.0"
+  version "0.16.0"
 
   on_macos do
     on_arm do
-      sha256 "d2bc7ac11abd45715a71f8f5f47f3a42196ef1c10c29b9d0edd11a6d351fb16c"
+      sha256 "8562967c28c99c3e215f35578ca0cdf17fb50d6b0e582a57a6ecf76bb0514458"
       url "https://github.com/MonotonicHQ/retrofit/releases/download/bin-v#{version}/retrofit_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "8967b8e04b4b2b5cf80644803783cb26806d7672462554a2e103f9b7c8804723"
+      sha256 "20cd69f5f8ba94359b4f4f3b5ab4a080c9421d6caa4e1cdb494e076c0470d4b4"
       url "https://github.com/MonotonicHQ/retrofit/releases/download/bin-v#{version}/retrofit_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "256dc21002c3d3d5fbeda526eaae3256b8ba92cee6aa1c5067276298090c7fbf"
+      sha256 "a53c1a0991a8c28f6c5a01a328930fd5c645706f7b53a32b3caa9c5af75244ae"
       url "https://github.com/MonotonicHQ/retrofit/releases/download/bin-v#{version}/retrofit_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "a1450568bd93823720e8e724b21b2565860b087da59f69c6f717f3b6f0b53901"
+      sha256 "063d69591dea54295f99ef26af645995e7d630a5037285f15f6ba479cea19c82"
       url "https://github.com/MonotonicHQ/retrofit/releases/download/bin-v#{version}/retrofit_linux_amd64.tar.gz"
     end
   end
@@ -31,6 +31,22 @@ cask "retrofit" do
   conflicts_with cask: "retrofit@wip"
 
   binary "retrofit"
+  manpage "man/man1/retrofit-catalog-accord.1"
+  manpage "man/man1/retrofit-catalog-compact.1"
+  manpage "man/man1/retrofit-catalog-create.1"
+  manpage "man/man1/retrofit-catalog-diff.1"
+  manpage "man/man1/retrofit-catalog-engine.1"
+  manpage "man/man1/retrofit-catalog-list.1"
+  manpage "man/man1/retrofit-catalog-member-add.1"
+  manpage "man/man1/retrofit-catalog-member-remove.1"
+  manpage "man/man1/retrofit-catalog-member.1"
+  manpage "man/man1/retrofit-catalog-rename.1"
+  manpage "man/man1/retrofit-catalog-retire.1"
+  manpage "man/man1/retrofit-catalog-set-default.1"
+  manpage "man/man1/retrofit-catalog-show.1"
+  manpage "man/man1/retrofit-catalog-squash.1"
+  manpage "man/man1/retrofit-catalog-withdraw.1"
+  manpage "man/man1/retrofit-catalog.1"
   manpage "man/man1/retrofit-data-capture.1"
   manpage "man/man1/retrofit-data-check.1"
   manpage "man/man1/retrofit-data-list.1"
@@ -66,6 +82,7 @@ cask "retrofit" do
   manpage "man/man1/retrofit-schema-create.1"
   manpage "man/man1/retrofit-schema-database-at.1"
   manpage "man/man1/retrofit-schema-drop.1"
+  manpage "man/man1/retrofit-schema-end.1"
   manpage "man/man1/retrofit-schema-engine.1"
   manpage "man/man1/retrofit-schema-form.1"
   manpage "man/man1/retrofit-schema-list.1"
@@ -74,6 +91,7 @@ cask "retrofit" do
   manpage "man/man1/retrofit-schema-ref-tables-remove.1"
   manpage "man/man1/retrofit-schema-ref-tables.1"
   manpage "man/man1/retrofit-schema-remove.1"
+  manpage "man/man1/retrofit-schema-rename.1"
   manpage "man/man1/retrofit-schema-scope-add.1"
   manpage "man/man1/retrofit-schema-scope-remove.1"
   manpage "man/man1/retrofit-schema-scope.1"
